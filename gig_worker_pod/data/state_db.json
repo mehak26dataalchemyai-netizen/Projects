@@ -1,0 +1,303 @@
+{
+  "worker_states": {
+    "W0002": {
+      "status": "Coached",
+      "notes": "Coaching email approved for test verification.",
+      "updated_at": "2026-06-03T11:52:01.065511"
+    },
+    "W0001": {
+      "status": "Coached",
+      "notes": "",
+      "updated_at": "2026-06-08T19:17:05.133876",
+      "appeal_active": true,
+      "appeal_reason": "Gpd mismatch was because of damage of phone",
+      "appeal_date": "2026-06-08T19:16:46.888003",
+      "submitted_proofs": "Receipt of device repair at Apple Store and carrier network log explaining GPS drift due to local tower maintenance.",
+      "proofs_submitted_at": "2026-06-05T14:12:58.929852"
+    },
+    "W0131": {
+      "status": "Suspended",
+      "notes": "",
+      "updated_at": "2026-06-03T12:16:05.365782"
+    },
+    "W0004": {
+      "status": "Verified",
+      "notes": "",
+      "updated_at": "2026-06-05T12:16:12.938507",
+      "appeal_active": false,
+      "appeal_reason": ""
+    }
+  },
+  "audit_logs": [
+    {
+      "timestamp": "2026-06-03T11:52:01.065511",
+      "worker_id": "W0002",
+      "worker_name": "Suhana Chakrabarti",
+      "proposed_action": "Send Coaching Email",
+      "executed_action": "Send Coaching Email",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Coaching email approved for test verification.",
+      "email_draft": "Dear Suhana, Please maintain your excellent attendance."
+    },
+    {
+      "timestamp": "2026-06-03T12:00:04.698811",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Suspend Worker",
+      "executed_action": "Suspend Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "",
+      "email_draft": "Subject: Urgent: Reliability and Fraud Issues\n\nDear Drishya Soni,\n\nBased on recent analysis, it has been determined that your performance has raised significant concerns regarding reliability and potential fraud activity. Specifically, your attendance rate is extremely low (6.7%), customer rating is 2.60/5.0, and shift completion rate is 49.9%. Furthermore, active fraud alerts indicate a high likelihood of location spoofing, which poses a substantial risk to our system's integrity and financial stability.\n\nWe urge you to take immediate action to rectify these issues. Failure to improve reliability and prevent fraudulent activity may lead to further action, up to and including suspension. We recommend that you seek support and guidance from your supervisor to address these concerns and maintain a fair and productive working relationship.\n\nBest regards, [Your Name]"
+    },
+    {
+      "timestamp": "2026-06-03T12:16:05.365782",
+      "worker_id": "W0131",
+      "worker_name": "Raunak Krish",
+      "proposed_action": "Suspend Worker",
+      "executed_action": "Suspend Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "",
+      "email_draft": "Subject: Temporary Suspension and Next Steps \n\nDear Raunak Krish, \n\nPlease be informed that we have temporarily suspended your access to the GigGuard platform due to significant performance bottlenecks and potential systemic abuse concerns. The investigation found that your attendance percentage was alarming, with only 10.0% of scheduled shifts completed over a 30-day period, and a total of 17 cancellations/no-shows is a significant spike that warrants further investigation. Additionally, our fraud investigation revealed a high risk of fraud, with a score of 98/100, which collectively suggests that you may be engaging in systemic abuse. \n\nWe will be in touch shortly to discuss possible next steps and provide additional information about the actions we will be taking. In the meantime, please refrain from attempting to access or log in to the platform.\n\nBest regards, \nGigGuard Compliance Team",
+      "dispatch_logs": [
+        "[2026-06-03 12:16:05] [Auth0 Platform] Revoking active JWT tokens for user_id=W0131",
+        "[2026-06-03 12:16:05] [Auth0 Platform] Updating user metadata: status=SUSPENDED, locked=True",
+        "[2026-06-03 12:16:05] [AWS SES] Sending Account Suspension notice to raunakkrish@gigguard.com",
+        "[2026-06-03 12:16:05] [Twilio SMS] Sending SMS alert: 'Your GigGuard app access has been temporarily suspended. Please check your email.' to +91-XXXX-X-0131",
+        "[2026-06-03 12:16:05] [Platform Operations] Locking scheduled shift registry for worker W0131"
+      ]
+    },
+    {
+      "timestamp": "2026-06-04T18:32:11.761389",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Process Worker Appeal",
+      "executed_action": "Status updated to Under Investigation",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Worker raised appeal: 'GPS location mismatch caused by high cellular interference'",
+      "email_draft": ""
+    },
+    {
+      "timestamp": "2026-06-04T18:35:11.404967",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Suspend Worker",
+      "executed_action": "Send Coaching Email",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "",
+      "email_draft": "Subject: Account Restriction and Suspension Notice\n\nDear Drishya Soni, this is a formal notice of account restriction and suspension due to your high risk worker profiles.\n\nBest regards, Policy and Consensus Agent (Agent 6) for GigGuard",
+      "execution_logs": [
+        "[Agent 7: Coaching/Training Service] Registered worker in mandatory reliability coaching training modules."
+      ],
+      "notification_logs": [
+        "[Agent 8: Audit Logger] Logged permanent consensus audit record.",
+        "[Agent 8: Email Service] Emailed worker regarding status transition to Coached.",
+        "[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Coached. Please log in to view details.'",
+        "[Agent 8: In-App Notifications] Posted critical dashboard alert for status Coached.",
+        "[Agent 8: Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-04T18:35:11.404967\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Suspend Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Send Coaching Email\nNotes / Reason    : No notes provided.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (AGENT 7)\n--------------------------------------------------\n* [Agent 7: Coaching/Training Service] Registered worker in mandatory reliability coaching training modules.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (AGENT 8)\n--------------------------------------------------\n* [Agent 8: Audit Logger] Logged permanent consensus audit record.\n[Agent 8: Email Service] Emailed worker regarding status transition to Coached.\n[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Coached. Please log in to view details.'\n[Agent 8: In-App Notifications] Posted critical dashboard alert for status Coached.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nSubject: Account Restriction and Suspension Notice\n\nDear Drishya Soni, this is a formal notice of account restriction and suspension due to your high risk worker profiles.\n\nBest regards, Policy and Consensus Agent (Agent 6) for GigGuard\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T11:57:55.887220",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Suspend Worker",
+      "executed_action": "Verify Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Automated verification test completed.",
+      "email_draft": "Subject: Suspension of Access Due to High-Risk Activity\n\nDear Drishya Soni,\n\nPursuant to our investigation, your access has been temporarily restricted due to high-risk behavior and associated reliability and fraud concerns. We will schedule a thorough review to discuss next steps.\n\nBest regards, Agent 6",
+      "execution_logs": [
+        "[Agent 7: Verification Service] Cleared worker registry security flags and marked as fully verified."
+      ],
+      "notification_logs": [
+        "[Agent 8: Audit Logger] Logged permanent consensus audit record.",
+        "[Agent 8: Email Service] Emailed worker regarding status transition to Verified.",
+        "[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'",
+        "[Agent 8: In-App Notifications] Posted critical dashboard alert for status Verified.",
+        "[Agent 8: Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T11:57:55.887220\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Suspend Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Verify Worker\nNotes / Reason    : Automated verification test completed.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (AGENT 7)\n--------------------------------------------------\n* [Agent 7: Verification Service] Cleared worker registry security flags and marked as fully verified.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (AGENT 8)\n--------------------------------------------------\n* [Agent 8: Audit Logger] Logged permanent consensus audit record.\n[Agent 8: Email Service] Emailed worker regarding status transition to Verified.\n[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'\n[Agent 8: In-App Notifications] Posted critical dashboard alert for status Verified.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nSubject: Suspension of Access Due to High-Risk Activity\n\nDear Drishya Soni,\n\nPursuant to our investigation, your access has been temporarily restricted due to high-risk behavior and associated reliability and fraud concerns. We will schedule a thorough review to discuss next steps.\n\nBest regards, Agent 6\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T12:16:12.938507",
+      "worker_id": "W0004",
+      "worker_name": "Keya Bhakta",
+      "proposed_action": "No Action",
+      "executed_action": "Verify Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "",
+      "email_draft": "",
+      "execution_logs": [
+        "[Agent 7: Verification Service] Cleared worker registry security flags and marked as fully verified."
+      ],
+      "notification_logs": [
+        "[Agent 8: Audit Logger] Logged permanent consensus audit record.",
+        "[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'",
+        "[Agent 8: In-App Notifications] Posted critical dashboard alert for status Verified.",
+        "[Agent 8: Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T12:16:12.938507\nWorker ID         : W0004\nWorker Name       : Keya Bhakta\nRisk Category     : Reliable Worker\nReliability Score : 88.53%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : No Action\nHuman Verdict     : EXECUTED\nExecuted Action   : Verify Worker\nNotes / Reason    : No notes provided.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (AGENT 7)\n--------------------------------------------------\n* [Agent 7: Verification Service] Cleared worker registry security flags and marked as fully verified.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (AGENT 8)\n--------------------------------------------------\n* [Agent 8: Audit Logger] Logged permanent consensus audit record.\n[Agent 8: SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'\n[Agent 8: In-App Notifications] Posted critical dashboard alert for status Verified.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nNo email template dispatched.\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T12:23:20.076452",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Request Proofs from Worker",
+      "executed_action": "Verify Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Automated verification test completed.",
+      "email_draft": "Subject: Urgent: Verification of Proofs Required \n\nDear Drishya Soni, \n\nWe have reviewed your account and require verification proofs to address concerns regarding your Risk scores. Please submit the necessary documents at your earliest convenience. Failure to comply may lead to suspension of your account.\n\nBest regards, [Your Name]",
+      "execution_logs": [
+        "[Verification Service] Cleared worker registry security flags and marked as fully verified."
+      ],
+      "notification_logs": [
+        "[Audit Logger] Logged permanent consensus audit record.",
+        "[Email Service] Emailed worker regarding status transition to Verified.",
+        "[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'",
+        "[In-App Notifications] Posted critical dashboard alert for status Verified.",
+        "[Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T12:23:20.076452\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Request Proofs from Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Verify Worker\nNotes / Reason    : Automated verification test completed.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (Action Execution)\n--------------------------------------------------\n* [Verification Service] Cleared worker registry security flags and marked as fully verified.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (Audit & Dispatch)\n--------------------------------------------------\n* [Audit Logger] Logged permanent consensus audit record.\n[Email Service] Emailed worker regarding status transition to Verified.\n[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Verified. Please log in to view details.'\n[In-App Notifications] Posted critical dashboard alert for status Verified.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nSubject: Urgent: Verification of Proofs Required \n\nDear Drishya Soni, \n\nWe have reviewed your account and require verification proofs to address concerns regarding your Risk scores. Please submit the necessary documents at your earliest convenience. Failure to comply may lead to suspension of your account.\n\nBest regards, [Your Name]\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T12:24:51.762609",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Request Proofs from Worker",
+      "executed_action": "Request Proofs from Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Need proof of GPS mismatch anomalies and replacement phone logs.",
+      "email_draft": "Please upload verification proof regarding device logs.",
+      "execution_logs": [
+        "[Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs."
+      ],
+      "notification_logs": [
+        "[Audit Logger] Logged permanent consensus audit record.",
+        "[Email Service] Emailed worker regarding status transition to Awaiting Proofs.",
+        "[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'",
+        "[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.",
+        "[Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T12:24:51.762609\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Request Proofs from Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Request Proofs from Worker\nNotes / Reason    : Need proof of GPS mismatch anomalies and replacement phone logs.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (Action Execution)\n--------------------------------------------------\n* [Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (Audit & Dispatch)\n--------------------------------------------------\n* [Audit Logger] Logged permanent consensus audit record.\n[Email Service] Emailed worker regarding status transition to Awaiting Proofs.\n[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'\n[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nPlease upload verification proof regarding device logs.\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T12:24:52.051975",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Worker Submits Verification Proofs",
+      "executed_action": "Status updated to Proofs Submitted",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Worker submitted verification proofs: 'Receipt of device repair at Apple Store and carrier network log explaining GPS drift due to local tower maintenance.'",
+      "email_draft": ""
+    },
+    {
+      "timestamp": "2026-06-05T12:33:05.442278",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Request Proofs from Worker",
+      "executed_action": "Request Proofs from Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Need proof of GPS mismatch anomalies and replacement phone logs.",
+      "email_draft": "Please upload verification proof regarding device logs.",
+      "execution_logs": [
+        "[Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs."
+      ],
+      "notification_logs": [
+        "[Audit Logger] Logged permanent consensus audit record.",
+        "[Email Service] Emailed worker regarding status transition to Awaiting Proofs.",
+        "[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'",
+        "[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.",
+        "[Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T12:33:05.442278\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Request Proofs from Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Request Proofs from Worker\nNotes / Reason    : Need proof of GPS mismatch anomalies and replacement phone logs.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (Action Execution)\n--------------------------------------------------\n* [Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (Audit & Dispatch)\n--------------------------------------------------\n* [Audit Logger] Logged permanent consensus audit record.\n[Email Service] Emailed worker regarding status transition to Awaiting Proofs.\n[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'\n[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nPlease upload verification proof regarding device logs.\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T12:33:05.714938",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Worker Submits Verification Proofs",
+      "executed_action": "Status updated to Proofs Submitted",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Worker submitted verification proofs: 'Receipt of device repair at Apple Store and carrier network log explaining GPS drift due to local tower maintenance.'",
+      "email_draft": ""
+    },
+    {
+      "timestamp": "2026-06-05T14:12:58.686264",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Request Proofs from Worker",
+      "executed_action": "Request Proofs from Worker",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Need proof of GPS mismatch anomalies and replacement phone logs.",
+      "email_draft": "Please upload verification proof regarding device logs.",
+      "execution_logs": [
+        "[Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs."
+      ],
+      "notification_logs": [
+        "[Audit Logger] Logged permanent consensus audit record.",
+        "[Email Service] Emailed worker regarding status transition to Awaiting Proofs.",
+        "[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'",
+        "[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.",
+        "[Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-05T14:12:58.686264\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Request Proofs from Worker\nHuman Verdict     : EXECUTED\nExecuted Action   : Request Proofs from Worker\nNotes / Reason    : Need proof of GPS mismatch anomalies and replacement phone logs.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (Action Execution)\n--------------------------------------------------\n* [Verification Service] Dispatched email/notification requesting verification proofs from worker. Case status set to Awaiting Proofs.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (Audit & Dispatch)\n--------------------------------------------------\n* [Audit Logger] Logged permanent consensus audit record.\n[Email Service] Emailed worker regarding status transition to Awaiting Proofs.\n[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Awaiting Proofs. Please log in to view details.'\n[In-App Notifications] Posted critical dashboard alert for status Awaiting Proofs.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nPlease upload verification proof regarding device logs.\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    },
+    {
+      "timestamp": "2026-06-05T14:12:58.929852",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Worker Submits Verification Proofs",
+      "executed_action": "Status updated to Proofs Submitted",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Worker submitted verification proofs: 'Receipt of device repair at Apple Store and carrier network log explaining GPS drift due to local tower maintenance.'",
+      "email_draft": ""
+    },
+    {
+      "timestamp": "2026-06-08T19:16:46.888003",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Process Worker Appeal",
+      "executed_action": "Status updated to Under Investigation",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "Worker raised appeal: 'Gpd mismatch was because of damage of phone'",
+      "email_draft": ""
+    },
+    {
+      "timestamp": "2026-06-08T19:17:05.135024",
+      "worker_id": "W0001",
+      "worker_name": "Drishya Soni",
+      "proposed_action": "Send Coaching Email",
+      "executed_action": "Send Coaching Email",
+      "approved": true,
+      "status": "EXECUTED",
+      "notes": "",
+      "email_draft": "Subject: Worker Status Update and Coaching Request\n\nDear Drishya Soni,\nThis email serves as a coaching request to further evaluate your capabilities and address the discrepancies in your recent activity. Your submitted proofs indicate some mitigating circumstances, but we still require additional clarity on ensuring reliability and compliance. Please find the detailed discussion points below. Please ensure compliance with all our guidelines. We are expecting you to provide additional information or documentation.\n\nBest regards,",
+      "execution_logs": [
+        "[Coaching/Training Service] Registered worker in mandatory reliability coaching training modules."
+      ],
+      "notification_logs": [
+        "[Audit Logger] Logged permanent consensus audit record.",
+        "[Email Service] Emailed worker regarding status transition to Coached.",
+        "[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Coached. Please log in to view details.'",
+        "[In-App Notifications] Posted critical dashboard alert for status Coached.",
+        "[Compliance Report Generator] Formatted downloadable PDF/dossier compliance dossier."
+      ],
+      "compliance_report": "==================================================\nGIG WORKER RELIABILITY COMPLIANCE DOSSIER\n==================================================\nCase Timestamp    : 2026-06-08T19:17:05.133876\nWorker ID         : W0001\nWorker Name       : Drishya Soni\nRisk Category     : High Risk\nReliability Score : 27.43%\n\n--------------------------------------------------\nDECISION DETAILS\n--------------------------------------------------\nProposed Action   : Send Coaching Email\nHuman Verdict     : EXECUTED\nExecuted Action   : Send Coaching Email\nNotes / Reason    : No notes provided.\n\n--------------------------------------------------\nEXECUTION PHASE LOGS (Action Execution)\n--------------------------------------------------\n* [Coaching/Training Service] Registered worker in mandatory reliability coaching training modules.\n\n--------------------------------------------------\nAUDIT & NOTIFICATION LOGS (Audit & Dispatch)\n--------------------------------------------------\n* [Audit Logger] Logged permanent consensus audit record.\n[Email Service] Emailed worker regarding status transition to Coached.\n[SMS Service] Dispatched SMS alert: 'GigGuard Alert: Account updated to Coached. Please log in to view details.'\n[In-App Notifications] Posted critical dashboard alert for status Coached.\n\n--------------------------------------------------\nEMAIL TRANSMISSION LOG\n--------------------------------------------------\nSubject: Worker Status Update and Coaching Request\n\nDear Drishya Soni,\nThis email serves as a coaching request to further evaluate your capabilities and address the discrepancies in your recent activity. Your submitted proofs indicate some mitigating circumstances, but we still require additional clarity on ensuring reliability and compliance. Please find the detailed discussion points below. Please ensure compliance with all our guidelines. We are expecting you to provide additional information or documentation.\n\nBest regards,\n\n==================================================\nGenerated automatically by GigGuard Hybrid Pod.\n"
+    }
+  ]
+}

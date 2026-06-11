@@ -1,0 +1,301 @@
+worker_id,name,city,role,experience_years,worker_category
+W0001,Drishya Soni,Delhi,Delivery Partner,4.6,risky
+W0002,Suhana Chakrabarti,Noida,Warehouse Staff,4.6,reliable
+W0003,Divyansh Devi,Faridabad,Delivery Partner,3.7,risky
+W0004,Keya Bhakta,Delhi,Delivery Partner,1.7,reliable
+W0005,Kismat Walla,Faridabad,Delivery Partner,3.6,risky
+W0006,Romil Krishnamurthy,Faridabad,Retail Associate,1.7,risky
+W0007,Riaan Yadav,Ghaziabad,Delivery Partner,4.7,risky
+W0008,Nakul Vasa,Gurgaon,Field Sales Agent,2.0,reliable
+W0009,Tara Bumb,Ghaziabad,Delivery Partner,1.0,reliable
+W0010,Aarna Thaker,Ghaziabad,Field Sales Agent,3.8,reliable
+W0011,Rania Manne,Gurgaon,BPO Executive,1.2,reliable
+W0012,Ira Kibe,Delhi,BPO Executive,2.1,medium
+W0013,Amira Ramesh,Faridabad,Field Sales Agent,3.7,risky
+W0014,Alia Reddy,Delhi,Delivery Partner,4.1,risky
+W0015,Shamik Bath,Delhi,Warehouse Staff,5.3,medium
+W0016,Taimur Thakur,Ghaziabad,Retail Associate,4.0,medium
+W0017,Madhav Din,Noida,Field Sales Agent,2.5,medium
+W0018,Manjari Sastry,Ghaziabad,Delivery Partner,3.9,risky
+W0019,Heer Lall,Faridabad,Warehouse Staff,1.4,reliable
+W0020,Badal Gade,Ghaziabad,BPO Executive,1.7,medium
+W0021,Shamik Raman,Delhi,Warehouse Staff,5.0,medium
+W0022,Neysa Grover,Gurgaon,Field Sales Agent,0.9,medium
+W0023,Kabir Rajagopalan,Ghaziabad,Warehouse Staff,4.1,risky
+W0024,Vedika Kadakia,Gurgaon,Warehouse Staff,2.0,medium
+W0025,Miraya Sharma,Faridabad,BPO Executive,1.9,reliable
+W0026,Jivika Lala,Gurgaon,BPO Executive,2.7,risky
+W0027,Yuvraj  Yadav,Noida,BPO Executive,3.2,reliable
+W0028,Zain Biswas,Delhi,Warehouse Staff,4.0,reliable
+W0029,Indrajit Dave,Gurgaon,BPO Executive,0.8,risky
+W0030,Yasmin Vala,Faridabad,Retail Associate,3.4,medium
+W0031,Chirag Lala,Delhi,Delivery Partner,4.2,risky
+W0032,Jayesh Sankar,Ghaziabad,Field Sales Agent,1.1,risky
+W0033,Nayantara Devi,Noida,Retail Associate,0.5,medium
+W0034,Damini Kaur,Ghaziabad,BPO Executive,4.7,risky
+W0035,Kismat Chana,Delhi,Field Sales Agent,5.1,risky
+W0036,Taran Vaidya,Faridabad,Warehouse Staff,1.3,risky
+W0037,Stuvan Bajwa,Faridabad,BPO Executive,5.6,reliable
+W0038,Nayantara Koshy,Ghaziabad,Retail Associate,0.6,risky
+W0039,Ojas Swaminathan,Ghaziabad,Warehouse Staff,0.8,medium
+W0040,Mahika Ram,Delhi,Delivery Partner,4.5,risky
+W0041,Indrajit Contractor,Faridabad,Warehouse Staff,1.2,reliable
+W0042,Zaina Kaul,Faridabad,Warehouse Staff,2.0,medium
+W0043,Zain Anand,Gurgaon,Warehouse Staff,5.6,risky
+W0044,Umang Chaudhary,Noida,Field Sales Agent,2.7,risky
+W0045,Bhamini Zachariah,Ghaziabad,Retail Associate,5.4,risky
+W0046,Hazel Handa,Delhi,Warehouse Staff,1.7,medium
+W0047,Rania Balasubramanian,Delhi,BPO Executive,3.5,medium
+W0048,Rati Subramaniam,Noida,Delivery Partner,0.9,risky
+W0049,Chirag Kade,Delhi,Warehouse Staff,0.9,risky
+W0050,Anika Iyer,Ghaziabad,Delivery Partner,3.3,reliable
+W0051,Bhamini Roy,Gurgaon,Warehouse Staff,3.5,medium
+W0052,Oorja Manda,Faridabad,BPO Executive,3.1,risky
+W0053,Hansh Dhar,Gurgaon,Warehouse Staff,1.0,medium
+W0054,Arnav Varughese,Gurgaon,Field Sales Agent,2.8,risky
+W0055,Ira Lanka,Delhi,Delivery Partner,0.8,medium
+W0056,Tejas Gole,Ghaziabad,Delivery Partner,1.9,risky
+W0057,Aradhya Goel,Faridabad,Retail Associate,1.3,reliable
+W0058,Kaira Arya,Ghaziabad,Retail Associate,1.9,reliable
+W0059,Yashvi Khurana,Gurgaon,BPO Executive,1.0,reliable
+W0060,Madhup Talwar,Faridabad,Delivery Partner,5.8,risky
+W0061,Elakshi Mann,Noida,Retail Associate,3.2,reliable
+W0062,Keya Dass,Gurgaon,Delivery Partner,1.4,reliable
+W0063,Manikya Bhasin,Gurgaon,Field Sales Agent,5.6,reliable
+W0064,Priyansh Dara,Ghaziabad,Retail Associate,4.3,medium
+W0065,Kavya Raja,Faridabad,Retail Associate,1.4,risky
+W0066,Azad Varughese,Noida,Delivery Partner,3.7,medium
+W0067,Raunak Tandon,Delhi,Field Sales Agent,0.8,risky
+W0068,Baiju Mahajan,Gurgaon,BPO Executive,5.6,risky
+W0069,Taran Sandhu,Noida,Delivery Partner,5.8,risky
+W0070,Saksham Bhat,Noida,Delivery Partner,3.8,reliable
+W0071,Veer Khosla,Noida,Retail Associate,1.2,risky
+W0072,Shayak Desai,Noida,BPO Executive,3.8,risky
+W0073,Ritvik Guha,Delhi,Retail Associate,4.1,risky
+W0074,Rohan Sha,Faridabad,Field Sales Agent,5.6,risky
+W0075,Aniruddh Kar,Ghaziabad,Warehouse Staff,2.0,reliable
+W0076,Charvi Dhar,Ghaziabad,Retail Associate,2.2,reliable
+W0077,Faiyaz Doctor,Delhi,Retail Associate,3.9,reliable
+W0078,Tushar Dugar,Delhi,Delivery Partner,3.5,risky
+W0079,Jayan Bains,Ghaziabad,Warehouse Staff,5.6,risky
+W0080,Elakshi Chopra,Noida,Field Sales Agent,2.1,reliable
+W0081,Elakshi Divan,Faridabad,Field Sales Agent,3.9,medium
+W0082,Vritika Yogi,Faridabad,Delivery Partner,4.2,risky
+W0083,Aarush Mann,Ghaziabad,Delivery Partner,5.7,risky
+W0084,Rhea Bedi,Ghaziabad,Delivery Partner,5.4,reliable
+W0085,Gokul Butala,Faridabad,Warehouse Staff,2.0,risky
+W0086,Ehsaan Kari,Noida,Field Sales Agent,1.6,risky
+W0087,Mohanlal Chandran,Ghaziabad,BPO Executive,3.2,risky
+W0088,Urvi Sani,Delhi,Retail Associate,5.1,reliable
+W0089,Ivana Mammen,Delhi,Field Sales Agent,4.7,reliable
+W0090,Shanaya Ramaswamy,Ghaziabad,Warehouse Staff,4.6,risky
+W0091,Ehsaan Kala,Gurgaon,BPO Executive,0.6,risky
+W0092,Samiha Ratta,Noida,BPO Executive,0.7,reliable
+W0093,Shanaya Hayre,Faridabad,BPO Executive,1.3,medium
+W0094,Umang Kala,Delhi,Field Sales Agent,2.5,reliable
+W0095,Aradhya Krishnamurthy,Ghaziabad,Warehouse Staff,4.3,reliable
+W0096,Anay Sama,Delhi,Field Sales Agent,4.8,risky
+W0097,Saanvi Randhawa,Faridabad,Warehouse Staff,5.6,medium
+W0098,Shalv Choudhury,Noida,Warehouse Staff,5.3,reliable
+W0099,Anaya Sridhar,Noida,Field Sales Agent,4.8,reliable
+W0100,Aarav Arya,Noida,Field Sales Agent,1.4,medium
+W0101,Aradhya Sethi,Delhi,Retail Associate,5.3,risky
+W0102,Trisha Seshadri,Noida,Warehouse Staff,5.0,medium
+W0103,Lavanya Kapadia,Ghaziabad,Field Sales Agent,5.0,medium
+W0104,Emir Dhar,Noida,Delivery Partner,4.1,reliable
+W0105,Emir Srinivas,Ghaziabad,Field Sales Agent,5.3,medium
+W0106,Dharmajan Varty,Ghaziabad,BPO Executive,2.7,medium
+W0107,Baiju Mand,Ghaziabad,Delivery Partner,1.1,risky
+W0108,Kiara Mani,Noida,BPO Executive,5.8,medium
+W0109,Badal Salvi,Delhi,Delivery Partner,3.8,medium
+W0110,Sahil Kaul,Ghaziabad,Retail Associate,3.8,medium
+W0111,Dishani Sen,Delhi,Retail Associate,5.4,risky
+W0112,Anay Khanna,Ghaziabad,Delivery Partner,4.4,reliable
+W0113,Pranay Sama,Faridabad,BPO Executive,4.3,reliable
+W0114,Anya Hayer,Noida,Field Sales Agent,2.9,risky
+W0115,Shamik Atwal,Ghaziabad,BPO Executive,2.2,risky
+W0116,Kashvi Sangha,Ghaziabad,BPO Executive,2.2,reliable
+W0117,Samaira Thaman,Ghaziabad,Retail Associate,4.3,medium
+W0118,Jhanvi Karpe,Noida,Warehouse Staff,2.8,risky
+W0119,Dishani Hora,Noida,BPO Executive,3.6,medium
+W0120,Dhruv Luthra,Faridabad,Delivery Partner,2.2,medium
+W0121,Uthkarsh Grover,Gurgaon,BPO Executive,3.8,reliable
+W0122,Advika Kuruvilla,Gurgaon,Retail Associate,2.9,medium
+W0123,Divyansh Luthra,Faridabad,Retail Associate,4.9,reliable
+W0124,Damini Rout,Noida,Delivery Partner,2.1,risky
+W0125,Anvi Ratta,Faridabad,Field Sales Agent,1.0,risky
+W0126,Bhamini Ratti,Ghaziabad,Warehouse Staff,4.9,reliable
+W0127,Ojas Sule,Delhi,Delivery Partner,1.8,reliable
+W0128,Shlok Tripathi,Faridabad,Delivery Partner,3.0,medium
+W0129,Zeeshan Toor,Faridabad,Warehouse Staff,4.5,risky
+W0130,Suhana Varty,Gurgaon,Retail Associate,1.8,medium
+W0131,Raunak Krish,Delhi,Delivery Partner,4.8,risky
+W0132,Kartik Bora,Noida,BPO Executive,3.1,reliable
+W0133,Kismat Ghosh,Noida,Delivery Partner,3.0,risky
+W0134,Kavya Goyal,Faridabad,BPO Executive,3.8,medium
+W0135,Yakshit Manne,Faridabad,BPO Executive,2.8,medium
+W0136,Seher Ratta,Gurgaon,Warehouse Staff,4.6,risky
+W0137,Romil Batta,Gurgaon,Field Sales Agent,4.6,medium
+W0138,Misha Bail,Ghaziabad,BPO Executive,3.2,risky
+W0139,Jiya Rana,Ghaziabad,Retail Associate,0.9,reliable
+W0140,Aarush Thaker,Noida,Field Sales Agent,2.3,medium
+W0141,Saira Kata,Delhi,Warehouse Staff,1.3,risky
+W0142,Charvi Sankaran,Noida,Warehouse Staff,0.9,medium
+W0143,Ishaan Soman,Ghaziabad,BPO Executive,3.1,medium
+W0144,Indrajit Sura,Noida,Retail Associate,2.6,reliable
+W0145,Ishita Wadhwa,Delhi,BPO Executive,2.6,risky
+W0146,Anya Chawla,Ghaziabad,Field Sales Agent,4.6,reliable
+W0147,Adah Chacko,Faridabad,BPO Executive,4.9,medium
+W0148,Neelofar Varghese,Gurgaon,Warehouse Staff,2.0,reliable
+W0149,Aaryahi Ramanathan,Delhi,Retail Associate,2.3,medium
+W0150,Aradhya Swamy,Gurgaon,Warehouse Staff,5.1,risky
+W0151,Ira Rao,Faridabad,BPO Executive,0.6,reliable
+W0152,Zara Anne,Faridabad,BPO Executive,4.1,medium
+W0153,Taran Brar,Gurgaon,Warehouse Staff,5.3,reliable
+W0154,Kiara Bawa,Delhi,Field Sales Agent,2.6,reliable
+W0155,Inaaya  Sawhney,Gurgaon,Field Sales Agent,2.4,reliable
+W0156,Shamik Bhalla,Ghaziabad,Retail Associate,1.9,medium
+W0157,Shayak Baral,Gurgaon,Delivery Partner,4.6,reliable
+W0158,Taimur Khurana,Ghaziabad,Warehouse Staff,4.1,reliable
+W0159,Riaan Gara,Delhi,Delivery Partner,5.7,risky
+W0160,Saira Agate,Delhi,BPO Executive,1.3,reliable
+W0161,Vardaniya Karpe,Gurgaon,Delivery Partner,3.6,reliable
+W0162,Samarth Ghose,Gurgaon,Field Sales Agent,4.7,reliable
+W0163,Rohan Korpal,Faridabad,BPO Executive,5.8,reliable
+W0164,Biju Mann,Delhi,Warehouse Staff,5.8,risky
+W0165,Mishti Rao,Faridabad,Delivery Partner,5.6,reliable
+W0166,Pari Sunder,Gurgaon,Retail Associate,5.7,risky
+W0167,Ivana Sunder,Delhi,BPO Executive,4.3,reliable
+W0168,Lavanya Mammen,Noida,Delivery Partner,4.3,risky
+W0169,Advika Apte,Faridabad,Delivery Partner,4.9,medium
+W0170,Elakshi Sant,Delhi,Field Sales Agent,3.4,risky
+W0171,Advika Varty,Ghaziabad,Delivery Partner,3.3,risky
+W0172,Faiyaz Garde,Delhi,Retail Associate,5.0,medium
+W0173,Tara Grover,Gurgaon,Field Sales Agent,4.0,reliable
+W0174,Piya Rajagopal,Noida,Retail Associate,1.5,medium
+W0175,Ryan Keer,Ghaziabad,BPO Executive,4.9,risky
+W0176,Gatik Seshadri,Gurgaon,Retail Associate,2.9,risky
+W0177,Eshani Bahl,Faridabad,Field Sales Agent,2.3,risky
+W0178,Yasmin Subramaniam,Delhi,Field Sales Agent,5.3,reliable
+W0179,Kartik Gopal,Gurgaon,BPO Executive,3.9,reliable
+W0180,Jivika Basak,Ghaziabad,Delivery Partner,3.2,medium
+W0181,Veer Krish,Noida,Retail Associate,1.7,medium
+W0182,Aaryahi Gill,Ghaziabad,Field Sales Agent,5.3,medium
+W0183,Badal Krish,Ghaziabad,BPO Executive,0.6,risky
+W0184,Mohanlal Cheema,Delhi,Warehouse Staff,4.5,reliable
+W0185,Taimur Kothari,Faridabad,Warehouse Staff,4.3,medium
+W0186,Aarush Chaudhuri,Gurgaon,Retail Associate,4.9,risky
+W0187,Arnav Banerjee,Ghaziabad,Warehouse Staff,2.7,reliable
+W0188,Umang Goswami,Ghaziabad,BPO Executive,2.5,reliable
+W0189,Jayesh Salvi,Faridabad,Field Sales Agent,2.8,risky
+W0190,Pihu Bhandari,Faridabad,Field Sales Agent,2.4,risky
+W0191,Shalv Dutt,Ghaziabad,Field Sales Agent,1.9,medium
+W0192,Sumer Bali,Noida,Field Sales Agent,1.2,reliable
+W0193,Alia Kade,Noida,Warehouse Staff,1.7,risky
+W0194,Faiyaz Hora,Ghaziabad,BPO Executive,5.9,medium
+W0195,Anya Chad,Faridabad,Field Sales Agent,5.9,risky
+W0196,Keya Garde,Ghaziabad,Warehouse Staff,2.5,reliable
+W0197,Riaan Dani,Delhi,BPO Executive,1.2,medium
+W0198,Chirag Varma,Delhi,BPO Executive,2.1,reliable
+W0199,Shray Contractor,Gurgaon,Delivery Partner,5.3,reliable
+W0200,Aarna Borde,Ghaziabad,Retail Associate,3.1,risky
+W0201,Anahi Karnik,Noida,Delivery Partner,1.9,medium
+W0202,Kabir Vora,Delhi,Delivery Partner,2.7,medium
+W0203,Yakshit Raja,Faridabad,Delivery Partner,1.3,reliable
+W0204,Seher Shenoy,Ghaziabad,Delivery Partner,6.0,risky
+W0205,Khushi Sani,Faridabad,Retail Associate,3.8,reliable
+W0206,Hridaan Boase,Noida,BPO Executive,2.6,risky
+W0207,Jiya Dani,Ghaziabad,BPO Executive,5.9,medium
+W0208,Jivin Ravi,Faridabad,BPO Executive,0.8,medium
+W0209,Shayak Lata,Delhi,Warehouse Staff,3.9,risky
+W0210,Purab Viswanathan,Delhi,Warehouse Staff,1.8,medium
+W0211,Tejas Dewan,Delhi,Warehouse Staff,0.5,risky
+W0212,Riaan Sunder,Faridabad,Retail Associate,2.1,medium
+W0213,Purab Bajwa,Ghaziabad,Field Sales Agent,4.4,reliable
+W0214,Shaan Malhotra,Delhi,Warehouse Staff,5.6,medium
+W0215,Ayesha Vala,Faridabad,Warehouse Staff,2.8,risky
+W0216,Advik Kadakia,Noida,Warehouse Staff,5.5,risky
+W0217,Faiyaz Dixit,Delhi,Delivery Partner,1.4,reliable
+W0218,Stuvan Varkey,Faridabad,BPO Executive,5.6,medium
+W0219,Veer Batta,Delhi,Retail Associate,4.3,medium
+W0220,Zain Sarkar,Gurgaon,Field Sales Agent,3.3,risky
+W0221,Yashvi Varma,Gurgaon,Delivery Partner,3.8,medium
+W0222,Nirvi Karnik,Ghaziabad,BPO Executive,1.9,medium
+W0223,Aarna Gade,Noida,BPO Executive,3.7,reliable
+W0224,Heer Lad,Ghaziabad,BPO Executive,0.7,reliable
+W0225,Abram Mand,Gurgaon,BPO Executive,4.1,reliable
+W0226,Abram Arora,Noida,BPO Executive,2.9,medium
+W0227,Kimaya Shukla,Delhi,Retail Associate,2.4,medium
+W0228,Jayesh Balakrishnan,Ghaziabad,Delivery Partner,5.2,medium
+W0229,Kiara Doshi,Gurgaon,Retail Associate,2.1,medium
+W0230,Uthkarsh Chanda,Faridabad,Delivery Partner,3.0,medium
+W0231,Ahana  Char,Ghaziabad,Field Sales Agent,1.1,medium
+W0232,Reyansh Goda,Faridabad,Delivery Partner,4.1,medium
+W0233,Priyansh Khosla,Gurgaon,Retail Associate,0.8,risky
+W0234,Romil Sura,Ghaziabad,BPO Executive,4.7,risky
+W0235,Abram Goyal,Gurgaon,Delivery Partner,1.6,risky
+W0236,Yasmin Ramaswamy,Noida,Field Sales Agent,2.9,risky
+W0237,Manjari Kohli,Gurgaon,Delivery Partner,0.7,risky
+W0238,Lagan Lall,Faridabad,Warehouse Staff,4.4,risky
+W0239,Ayesha Seshadri,Faridabad,Delivery Partner,3.5,medium
+W0240,Ivan Sachdeva,Noida,Delivery Partner,3.0,reliable
+W0241,Manjari Dash,Noida,Retail Associate,5.6,reliable
+W0242,Navya Saxena,Faridabad,Field Sales Agent,2.8,medium
+W0243,Prerak Bains,Gurgaon,Warehouse Staff,3.0,medium
+W0244,Seher Baral,Gurgaon,Warehouse Staff,5.6,reliable
+W0245,Jayan Bhardwaj,Noida,Delivery Partner,2.0,risky
+W0246,Mannat Raval,Ghaziabad,BPO Executive,2.0,medium
+W0247,Ojas Brahmbhatt,Ghaziabad,Field Sales Agent,5.1,reliable
+W0248,Pranay Majumdar,Gurgaon,Warehouse Staff,3.0,risky
+W0249,Advika Chadha,Ghaziabad,Field Sales Agent,3.5,medium
+W0250,Inaaya  Thaman,Gurgaon,Retail Associate,5.6,risky
+W0251,Jivin Kara,Noida,BPO Executive,2.6,reliable
+W0252,Veer Sami,Delhi,Field Sales Agent,4.6,medium
+W0253,Mishti Gara,Gurgaon,Retail Associate,5.9,risky
+W0254,Mamooty Dua,Noida,Retail Associate,5.8,risky
+W0255,Lakshay Deshmukh,Faridabad,BPO Executive,2.3,reliable
+W0256,Nakul Kaul,Gurgaon,Delivery Partner,3.4,reliable
+W0257,Anay Chopra,Delhi,Warehouse Staff,2.8,medium
+W0258,Kimaya Sharma,Noida,Delivery Partner,3.1,risky
+W0259,Bhamini Sehgal,Ghaziabad,BPO Executive,4.3,medium
+W0260,Mohanlal Mahajan,Delhi,Field Sales Agent,5.2,risky
+W0261,Hazel Gera,Gurgaon,Field Sales Agent,3.9,risky
+W0262,Riya Jhaveri,Faridabad,Delivery Partner,3.9,medium
+W0263,Shalv Doctor,Ghaziabad,Warehouse Staff,4.6,reliable
+W0264,Zaina Balay,Delhi,Delivery Partner,2.9,medium
+W0265,Abram Sha,Ghaziabad,Delivery Partner,0.8,risky
+W0266,Kashvi Mannan,Ghaziabad,Field Sales Agent,2.6,reliable
+W0267,Seher Bera,Noida,BPO Executive,2.8,reliable
+W0268,Ivan Lad,Noida,Warehouse Staff,1.5,risky
+W0269,Seher Borde,Gurgaon,BPO Executive,4.3,risky
+W0270,Kabir Garde,Faridabad,Warehouse Staff,1.8,medium
+W0271,Taran Kunda,Ghaziabad,Retail Associate,1.9,risky
+W0272,Vaibhav Konda,Gurgaon,Field Sales Agent,4.2,reliable
+W0273,Ishaan Varma,Delhi,Retail Associate,5.7,reliable
+W0274,Jivin Setty,Ghaziabad,Retail Associate,4.3,risky
+W0275,Vardaniya Kant,Ghaziabad,Warehouse Staff,6.0,medium
+W0276,Saira Choudhary,Delhi,Warehouse Staff,2.6,medium
+W0277,Oorja Deol,Faridabad,Field Sales Agent,6.0,medium
+W0278,Samiha Salvi,Delhi,Retail Associate,2.0,medium
+W0279,Chirag Gala,Delhi,BPO Executive,4.6,risky
+W0280,Nayantara Mand,Noida,BPO Executive,4.9,medium
+W0281,Jayan Madan,Noida,BPO Executive,1.9,reliable
+W0282,Seher Subramaniam,Noida,Delivery Partner,5.5,risky
+W0283,Piya Halder,Delhi,Field Sales Agent,4.8,risky
+W0284,Biju Lanka,Faridabad,Field Sales Agent,4.5,reliable
+W0285,Nehmat Lanka,Ghaziabad,Field Sales Agent,4.6,reliable
+W0286,Nehmat Kannan,Noida,Warehouse Staff,4.8,reliable
+W0287,Prerak Ranganathan,Faridabad,BPO Executive,5.5,medium
+W0288,Tara Sarraf,Ghaziabad,Retail Associate,5.8,reliable
+W0289,Kismat Shetty,Ghaziabad,Delivery Partner,3.1,medium
+W0290,Devansh Kalla,Noida,Warehouse Staff,5.2,reliable
+W0291,Neelofar Jha,Gurgaon,BPO Executive,2.5,risky
+W0292,Reyansh Bir,Delhi,Field Sales Agent,3.5,medium
+W0293,Keya Swaminathan,Ghaziabad,Field Sales Agent,3.7,medium
+W0294,Ehsaan Sen,Ghaziabad,Delivery Partner,4.2,risky
+W0295,Lagan Talwar,Delhi,BPO Executive,5.4,medium
+W0296,Suhana Chokshi,Ghaziabad,BPO Executive,1.7,risky
+W0297,Neysa Shroff,Gurgaon,Field Sales Agent,4.1,reliable
+W0298,Hridaan Dara,Noida,Delivery Partner,5.7,reliable
+W0299,Samiha Thakur,Gurgaon,Delivery Partner,1.0,medium
+W0300,Yakshit Rajagopal,Noida,Retail Associate,3.0,risky
